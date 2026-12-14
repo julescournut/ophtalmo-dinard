@@ -9,7 +9,6 @@ if (!reducedMotion && 'IntersectionObserver' in window) {
   const groups = [
     '.section-header',
     '.expertise',
-    '.secondary',
     '.parcours-photo',
     '.timeline li',
     '.list li',
@@ -39,8 +38,19 @@ if (!reducedMotion && 'IntersectionObserver' in window) {
 
 document.querySelectorAll('[data-open-dialog]').forEach((trigger) => {
   const dialog = document.getElementById(trigger.dataset.openDialog);
-  trigger.addEventListener('click', () => dialog.showModal());
+  if (!dialog) {
+    return;
+  }
+  trigger.addEventListener('click', (event) => {
+    event.preventDefault();
+    dialog.showModal();
+  });
 });
+
+const dialogFromHash = window.location.hash ? document.getElementById(window.location.hash.slice(1)) : null;
+if (dialogFromHash instanceof HTMLDialogElement) {
+  dialogFromHash.showModal();
+}
 
 document.querySelectorAll('.dialog').forEach((dialog) => {
   dialog.querySelectorAll('[data-close-dialog]').forEach((button) => {
