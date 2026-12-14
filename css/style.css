@@ -438,9 +438,10 @@ body:has(.dialog[open]) { overflow: hidden; }
   .expertise,
   .parcours-grid,
   .contact-grid,
-  .booking-options,
   .page-grid,
   .publications { grid-template-columns: 1fr; }
+  .booking-options { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+  .booking-option .button { white-space: normal; max-width: 100%; }
   .page-aside { position: static; }
   .timeline li { grid-template-columns: 1fr; gap: .25rem; }
   .expertise-reverse .media { order: 0; }
@@ -467,6 +468,11 @@ body:has(.dialog[open]) { overflow: hidden; }
   .brand-role { font-size: .75rem; }
   .header-button { padding: .55rem .75rem; }
   .header-button .icon-external { display: none; }
+  .dialog-header { padding: 1rem 1.25rem; }
+  .dialog-header h2 { font-size: 1.6rem; }
+  .dialog-body { padding: 1rem 1.25rem 1.5rem; }
+  .booking-option { padding: 1.25rem; }
+  .booking-option .button { width: 100%; text-align: center; }
 }
 
 @media (max-width: 359px) {
