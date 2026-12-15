@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Variante C : vert profond | Dr Ben Miloud</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css?v=18">
+  <style>
+  body { margin: 0; }
+  .v-switch { position: fixed; right: 1rem; bottom: 1rem; z-index: 50; display: flex; gap: .25rem; padding: .4rem; background: rgba(22, 50, 58, .92); border-radius: 2px; font-family: var(--font-body); font-size: .8rem; }
+  .v-switch a { padding: .35rem .6rem; color: #fff; text-decoration: none; }
+  .v-switch a:hover, .v-switch a[aria-current="page"] { background: var(--color-accent); color: #fff; }
+  .v-mods { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .v-mods a { display: block; height: 100%; text-decoration: none; color: inherit; }
+  .v-mod-title, .v-mod-text, .v-num { display: block; }
+  .v-mod-title { font-family: var(--font-display); font-size: 1.45rem; line-height: 1.2; }
+  .v-mod-text { margin-top: .5rem; font-size: .92rem; line-height: 1.6; }
+  .v-nav { display: flex; list-style: none; margin: 0; padding: 0; }
+  .v-nav a { text-decoration: none; }
+  .v-spacer { height: 180vh; padding-top: 4rem; background: var(--color-tint); text-align: center; }
+  .v-spacer p { font-size: .95rem; }
+  @media (max-width: 900px) {
+    .v-mods { grid-template-columns: 1fr; }
+    .v-nav { display: none; }
+  }
+
+  .c-wrap { background: radial-gradient(120% 90% at 85% 10%, #21454f 0%, var(--color-ink) 55%, #10272d 100%); color: #dce5e6; }
+  .c-header { position: sticky; top: 0; z-index: 20; background: var(--color-ink); transition: box-shadow .3s; }
+  body.is-scrolled .c-header { box-shadow: 0 6px 24px rgba(0, 0, 0, .25); }
+  body.is-scrolled .c-header .container { min-height: 4.25rem; border-bottom-color: transparent; }
+  .c-header .container { transition: min-height .3s; display: flex; align-items: center; justify-content: space-between; gap: 2rem; min-height: 5.5rem; border-bottom: 1px solid rgba(209, 176, 122, .25); }
+  .c-brand { font-family: var(--font-display); font-size: 1.55rem; font-weight: 600; letter-spacing: .16em; color: var(--color-accent-light); text-decoration: none; }
+  .c-header .v-nav { gap: 2.5rem; margin-left: auto; }
+  .c-header .v-nav a { color: #dce5e6; font-size: .8rem; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; }
+  .c-header .v-nav a:hover { color: var(--color-accent-light); }
+  .c-rdv { padding: .7rem 1.3rem; border: 1px solid var(--color-accent-light); color: var(--color-accent-light); font-size: .8rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; text-decoration: none; transition: background .3s, color .3s; }
+  .c-rdv:hover { background: var(--color-accent-light); color: var(--color-ink); }
+  .c-hero .container { display: grid; grid-template-columns: 1.3fr .7fr; gap: clamp(2rem, 6vw, 6rem); align-items: center; padding-top: clamp(3rem, 5vw, 4.5rem); padding-bottom: clamp(3.5rem, 6vw, 5.5rem); }
+  .c-hero h1 { color: #fff; font-size: clamp(2.5rem, 3.8vw, 3.7rem); line-height: 1.1; }
+  .c-hero h1 em { font-style: italic; color: var(--color-accent-light); }
+  .c-hero .lead { max-width: 36rem; margin-top: 1.5rem; color: #c3d0d2; }
+  .c-actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 2.25rem; }
+  .c-gold { background: var(--color-accent-light); border-color: var(--color-accent-light); color: var(--color-ink); }
+  .c-gold:hover { background: transparent; color: var(--color-accent-light); }
+  .c-photo { position: relative; padding: 0 0 1.5rem 1.5rem; }
+  .c-photo::before { content: ""; position: absolute; left: 0; bottom: 0; width: 55%; height: 55%; background: var(--color-accent-light); opacity: .9; }
+  .c-photo img { position: relative; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 30%; }
+  .c-band { background: #f6f3ec; padding: 2.75rem 0; border-top: 1px solid rgba(138, 106, 59, .35); }
+  .c-band .v-mods li { padding: 0 2rem; }
+  .c-band .v-mods li:first-child { padding-left: 0; }
+  .c-band .v-mods li + li { border-left: 1px solid rgba(138, 106, 59, .3); }
+  .c-band .v-mod-title { color: var(--color-ink); }
+  .c-band .v-mod-text { color: var(--color-text); }
+  .c-band a:hover .v-mod-title { color: var(--color-accent); }
+  @media (max-width: 900px) {
+    .c-hero .container { grid-template-columns: 1fr; }
+    .c-band .v-mods li, .c-band .v-mods li:first-child { padding: 1.25rem 0; border-left: 0; }
+  }
+  </style>
+</head>
+<body>
+  <header class="c-header">
+    <div class="container">
+      <a class="c-brand" href="../index.html">Dr BEN MILOUD</a>
+      <nav aria-label="Navigation principale">
+        <ul class="v-nav">
+          <li><a href="../index.html#expertises">Expertises</a></li>
+          <li><a href="../index.html#parcours">Parcours</a></li>
+          <li><a href="../index.html#cabinet">Le cabinet</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="c-rdv" href="../index.html#contact">Rendez-vous</a>
+    </div>
+  </header>
+  <div class="c-wrap">
+    <section class="c-hero">
+      <div class="container">
+        <div>
+          <h1>Dr Na’im Ben Miloud, votre ophtalmologue <em>à Dinard</em></h1>
+          <p class="lead">Chirurgien ophtalmologiste spécialisé en chirurgie oculoplastique, le Dr Ben Miloud exerce au centre d'ophtalmologie de Dinard et au CHU de Rennes. Son activité couvre l’ophtalmologie médicale et chirurgicale, avec une expertise particulière en chirurgie réfractive et en esthétique du regard.</p>
+          <div class="c-actions">
+            <a class="button c-gold" href="../index.html#contact">Prendre rendez-vous</a>
+            <a class="button button-outline-light" href="../index.html#expertises">Découvrir les expertises</a>
+          </div>
+        </div>
+        <figure class="c-photo"><img src="../images/hero.jpg" alt="Le Dr Na’im Ben Miloud en échange avec un confrère" width="435" height="720"></figure>
+      </div>
+    </section>
+  </div>
+  <main>
+    <div class="c-band">
+      <div class="container">
+        <ul class="v-mods">
+          <li><a href="../index.html#expertises"><span class="v-mod-title">Esthétique du regard</span><span class="v-mod-text">Blépharoplastie, toxine botulique et rajeunissement du regard.</span></a></li>
+          <li><a href="../index.html#expertises"><span class="v-mod-title">Chirurgie réfractive</span><span class="v-mod-text">Correction de la vue au laser et alternatives aux lunettes et lentilles.</span></a></li>
+          <li><a href="../index.html#expertises"><span class="v-mod-title">Chirurgie oculoplastique</span><span class="v-mod-text">Chirurgie des paupières, de l’orbite et des voies lacrymales.</span></a></li>
+          <li><a href="../index.html#expertises"><span class="v-mod-title">Ophtalmologie générale et cataracte</span><span class="v-mod-text">Consultations, suivi des maladies oculaires et chirurgie de la cataracte.</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </main>
+  <div class="v-spacer"><p>Espace vide pour observer le comportement du menu au défilement.</p></div>
+  <script>
+    const onScroll = () => document.body.classList.toggle('is-scrolled', window.scrollY > 10);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  </script>
+  <nav class="v-switch" aria-label="Variantes">
+    <a href="index.html">Toutes les variantes</a>
+    <a href="a-classique.html">A</a><a href="b-ecran-partage.html">B</a><a href="c-vert-profond.html" aria-current="page">C</a><a href="d-centre.html">D</a>
+    <a href="../index.html">Version actuelle</a>
+  </nav>
+</body>
+</html>
