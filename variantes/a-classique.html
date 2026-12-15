@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Variante A : classique raffiné | Dr Ben Miloud</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css?v=18">
+  <style>
+  body { margin: 0; }
+  .v-switch { position: fixed; right: 1rem; bottom: 1rem; z-index: 50; display: flex; gap: .25rem; padding: .4rem; background: rgba(22, 50, 58, .92); border-radius: 2px; font-family: var(--font-body); font-size: .8rem; }
+  .v-switch a { padding: .35rem .6rem; color: #fff; text-decoration: none; }
+  .v-switch a:hover, .v-switch a[aria-current="page"] { background: var(--color-accent); color: #fff; }
+  .v-mods { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .v-mods a { display: block; height: 100%; text-decoration: none; color: inherit; }
+  .v-mod-title, .v-mod-text, .v-num { display: block; }
+  .v-mod-title { font-family: var(--font-display); font-size: 1.45rem; line-height: 1.2; }
+  .v-mod-text { margin-top: .5rem; font-size: .92rem; line-height: 1.6; }
+  .v-nav { display: flex; list-style: none; margin: 0; padding: 0; }
+  .v-nav a { text-decoration: none; }
+  .v-spacer { height: 180vh; padding-top: 4rem; background: var(--color-tint); text-align: center; }
+  .v-spacer p { font-size: .95rem; }
+  @media (max-width: 900px) {
+    .v-mods { grid-template-columns: 1fr; }
+    .v-nav { display: none; }
+  }
+
+  :root { --cream: #f8f5ef; }
+  .a-top { background: var(--color-ink); color: #c9d4d6; font-size: .82rem; letter-spacing: .03em; }
+  .a-top .container { display: flex; justify-content: space-between; gap: 1rem; padding-top: .55rem; padding-bottom: .55rem; }
+  .a-top a { color: #fff; text-decoration: none; }
+  .a-top span + span::before { content: "·"; margin: 0 .75rem; color: var(--color-accent-light); }
+  .a-header { position: sticky; top: 0; z-index: 20; background: var(--cream); border-bottom: 1px solid rgba(138, 106, 59, .25); transition: box-shadow .3s; }
+  body.is-scrolled .a-header { box-shadow: 0 6px 24px rgba(22, 50, 58, .08); }
+  .a-header .container { display: flex; align-items: center; justify-content: space-between; min-height: 5.5rem; gap: 2rem; transition: min-height .3s; }
+  body.is-scrolled .a-header .container { min-height: 4.25rem; }
+  .a-brand { font-family: var(--font-display); font-size: 1.55rem; font-weight: 600; letter-spacing: .14em; color: var(--color-ink); text-decoration: none; }
+  .a-header .v-nav { gap: 2.5rem; margin-left: auto; }
+  .a-header .v-nav a { font-size: .78rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--color-ink); }
+  .a-header .v-nav a:hover { color: var(--color-accent); }
+  .a-rdv { padding: .75rem 1.4rem; border: 1px solid var(--color-accent); color: var(--color-ink); font-size: .78rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; text-decoration: none; transition: background .3s, color .3s; }
+  .a-rdv:hover { background: var(--color-accent); color: #fff; }
+  .a-hero { background: var(--cream); padding: clamp(2.5rem, 5vw, 4.5rem) 0 clamp(3rem, 5vw, 4.5rem); }
+  .a-hero .container { display: grid; grid-template-columns: 1.25fr .75fr; gap: clamp(2rem, 6vw, 6rem); align-items: center; }
+  .a-eyebrow { margin: 0 0 1.5rem; font-size: .78rem; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; color: var(--color-accent); }
+  .a-hero h1 { font-size: clamp(2.6rem, 4vw, 3.9rem); font-weight: 500; line-height: 1.08; }
+  .a-hero .lead { max-width: 36rem; margin-top: 1.5rem; }
+  .a-actions { display: flex; flex-wrap: wrap; gap: 1.75rem; align-items: center; margin-top: 2.25rem; }
+  .a-link { color: var(--color-ink); font-weight: 500; text-decoration: none; border-bottom: 1px solid var(--color-accent); padding-bottom: .2rem; }
+  .a-photo { position: relative; padding: 1.75rem 1.75rem 0 0; }
+  .a-photo::before { content: ""; position: absolute; top: 0; right: 0; width: 62%; height: 72%; background: var(--color-ink); }
+  .a-photo img { position: relative; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 30%; }
+  .a-band { background: var(--color-ink); padding: 2.75rem 0; }
+  .a-band .v-mods li { padding: 0 2rem; }
+  .a-band .v-mods li:first-child { padding-left: 0; }
+  .a-band .v-mods li + li { border-left: 1px solid rgba(209, 176, 122, .3); }
+  .a-band .v-mod-title { color: var(--color-accent-light); }
+  .a-band .v-mod-text { color: #c3d0d2; }
+  .a-band a:hover .v-mod-title { color: #fff; }
+  @media (max-width: 900px) {
+    .a-top .container { flex-direction: column; gap: .2rem; }
+    .a-hero .container { grid-template-columns: 1fr; }
+    .a-band .v-mods li, .a-band .v-mods li:first-child { padding: 1.25rem 0; border-left: 0; }
+  }
+  </style>
+</head>
+<body>
+  <div class="a-top">
+    <div class="container">
+      <p style="margin:0"><span>40 rue Gardiner, Dinard</span><span>Du lundi au samedi</span></p>
+      <a href="tel:+33299163790">02 99 16 37 90</a>
+    </div>
+  </div>
+  <header class="a-header">
+    <div class="container">
+      <a class="a-brand" href="../index.html">Dr BEN MILOUD</a>
+      <nav aria-label="Navigation principale">
+        <ul class="v-nav">
+          <li><a href="../index.html#expertises">Expertises</a></li>
+          <li><a href="../index.html#parcours">Parcours</a></li>
+          <li><a href="../index.html#cabinet">Le cabinet</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="a-rdv" href="../index.html#contact">Rendez-vous</a>
+    </div>
+  </header>
+  <main>
+    <section class="a-hero">
+      <div class="container">
+        <div>
+          <p class="a-eyebrow">Ophtalmologie · Chirurgie oculoplastique</p>
+          <h1>Dr Na’im Ben Miloud, votre ophtalmologue à Dinard</h1>
+          <p class="lead">Chirurgien ophtalmologiste spécialisé en chirurgie oculoplastique, le Dr Ben Miloud exerce au centre d'ophtalmologie de Dinard et au CHU de Rennes. Son activité couvre l’ophtalmologie médicale et chirurgicale, avec une expertise particulière en chirurgie réfractive et en esthétique du regard.</p>
+          <div class="a-actions">
+            <a class="button" href="../index.html#contact">Prendre rendez-vous</a>
+            <a class="a-link" href="../index.html#expertises">Découvrir les expertises</a>
+          </div>
+        </div>
+        <figure class="a-photo"><img src="../images/hero.jpg" alt="Le Dr Na’im Ben Miloud en échange avec un confrère" width="435" height="720"></figure>
+      </div>
+    </section>
+    <div class="a-band">
+      <div class="container">
+        <ul class="v-mods">
+          <li><a href="../index.html#expertises"><span class="v-mod-title">Esthétique du regard</span><span class="v-mod-text">Blépharoplastie, toxine botulique et rajeunissement du regard.</span></a></li>
+          <li><a href="../index.html#expertises"><span class="v-mod-title">Chirurgie réfractive</span><span class="v-mod-text">Correction de la vue au laser et alternatives aux lunettes et lentilles.</span></a></li>
+          <li><a href="../index.html#expertises"><span class="v-mod-title">Chirurgie oculoplastique</span><span class="v-mod-text">Chirurgie des paupières, de l’orbite et des voies lacrymales.</span></a></li>
+          <li><a href="../index.html#expertises"><span class="v-mod-title">Ophtalmologie générale et cataracte</span><span class="v-mod-text">Consultations, suivi des maladies oculaires et chirurgie de la cataracte.</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </main>
+  <div class="v-spacer"><p>Espace vide pour observer le comportement du menu au défilement.</p></div>
+  <script>
+    const onScroll = () => document.body.classList.toggle('is-scrolled', window.scrollY > 10);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  </script>
+  <nav class="v-switch" aria-label="Variantes">
+    <a href="index.html">Toutes les variantes</a>
+    <a href="a-classique.html" aria-current="page">A</a><a href="b-ecran-partage.html">B</a><a href="c-vert-profond.html">C</a><a href="d-centre.html">D</a>
+    <a href="../index.html">Version actuelle</a>
+  </nav>
+</body>
+</html>
