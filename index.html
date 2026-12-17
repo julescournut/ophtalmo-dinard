@@ -18,12 +18,12 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Dr Na’im Ben Miloud, ophtalmologue à Dinard">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="favicon.ico" sizes="32x32">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="icon" href="favicon.ico?v=2" sizes="32x32">
+  <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
   <link rel="preload" href="fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=18">
+  <link rel="stylesheet" href="css/style.css?v=28">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -50,35 +50,39 @@
   }
   </script>
 </head>
-<body>
+<body class="home">
   <a class="skip-link" href="#contenu">Aller au contenu</a>
 
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="#">
-        <img class="brand-logo" src="favicon.svg" alt="" width="44" height="44">
         <span class="brand-text">
           <span class="brand-name">Dr BEN MILOUD</span>
         </span>
       </a>
-      <nav aria-label="Navigation principale">
-        <ul class="nav-links">
-          <li><a href="#expertises">Expertises</a></li>
-          <li><a href="#parcours">Parcours</a></li>
-          <li><a href="#cabinet">Le cabinet</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
-      <a class="button header-button" href="#contact" data-open-dialog="rendez-vous"><span class="button-long">Prendre rendez-vous</span><span class="button-short">Rendez-vous</span></a>
+      <div class="header-actions">
+        <nav id="menu-principal" aria-label="Navigation principale">
+          <ul class="nav-links">
+            <li><a href="#expertises">Expertises</a></li>
+            <li><a href="resultats.html">Résultats</a></li>
+            <li><a href="#parcours">Parcours</a></li>
+            <li><a href="#cabinet">Le cabinet</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <a class="button header-button" href="#contact" data-open-dialog="rendez-vous"><svg class="icon-calendar" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="1" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3.5 10h17M8 3v4M16 3v4" stroke="currentColor" stroke-width="1.6"/></svg><span>Rendez-vous</span></a>
+        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu-principal" aria-label="Ouvrir le menu"><svg class="icon-menu" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><svg class="icon-close" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+      </div>
     </div>
   </header>
 
   <main id="contenu">
 
     <section class="hero">
-      <div class="container hero-grid">
+      <div class="hero-grid">
         <div class="hero-text">
-          <h1>Dr Na’im Ben Miloud, votre ophtalmologue à Dinard</h1>
+          <h1>Dr Na’im Ben Miloud, votre ophtalmologue <em>à Dinard</em></h1>
+          <hr class="hero-rule">
           <p class="lead">Chirurgien ophtalmologiste spécialisé en chirurgie oculoplastique, le Dr Ben Miloud exerce au centre d'ophtalmologie de Dinard et au CHU de Rennes. Son activité couvre l’ophtalmologie médicale et chirurgicale, avec une expertise particulière en chirurgie réfractive et en esthétique du regard.</p>
           <div class="hero-actions">
             <a class="button" href="#contact" data-open-dialog="rendez-vous">Prendre rendez-vous</a>
@@ -86,16 +90,16 @@
           </div>
         </div>
         <figure class="hero-photo">
-          <img src="images/hero.jpg" alt="Le Dr Na’im Ben Miloud en échange avec un confrère" width="435" height="720" style="object-position: 50% 40%">
+          <img src="images/hero_enhanced.jpg" alt="Le Dr Na’im Ben Miloud en échange avec un confrère" width="944" height="1568">
         </figure>
       </div>
       <div class="key-facts-band">
       <div class="container">
         <ul class="key-facts">
-          <li><a href="#esthetique-du-regard"><span class="key-fact-title">Esthétique du regard</span><span class="key-fact-text">Blépharoplastie, toxine botulique et rajeunissement du regard.</span></a></li>
-          <li><a href="#chirurgie-refractive"><span class="key-fact-title">Chirurgie réfractive</span><span class="key-fact-text">Correction de la vue au laser et alternatives aux lunettes et lentilles.</span></a></li>
-          <li><a href="#chirurgie-oculoplastique"><span class="key-fact-title">Chirurgie oculoplastique</span><span class="key-fact-text">Chirurgie des paupières, de l’orbite et des voies lacrymales.</span></a></li>
-          <li><a href="#ophtalmologie-generale"><span class="key-fact-title">Ophtalmologie générale et cataracte</span><span class="key-fact-text">Consultations, suivi des maladies oculaires et chirurgie de la cataracte.</span></a></li>
+          <li><a href="#esthetique-du-regard"><span class="key-fact-num">01</span><span class="key-fact-title">Esthétique du regard</span><span class="key-fact-text">Blépharoplastie, toxine botulique et rajeunissement du regard.</span></a></li>
+          <li><a href="#chirurgie-refractive"><span class="key-fact-num">02</span><span class="key-fact-title">Chirurgie réfractive</span><span class="key-fact-text">Correction de la vue au laser et alternatives aux lunettes et lentilles.</span></a></li>
+          <li><a href="#chirurgie-oculoplastique"><span class="key-fact-num">03</span><span class="key-fact-title">Chirurgie oculoplastique</span><span class="key-fact-text">Chirurgie des paupières, de l’orbite et des voies lacrymales.</span></a></li>
+          <li><a href="#ophtalmologie-generale"><span class="key-fact-num">04</span><span class="key-fact-title">Ophtalmologie générale et cataracte</span><span class="key-fact-text">Consultations, suivi des maladies oculaires et chirurgie de la cataracte.</span></a></li>
         </ul>
       </div>
       </div>
@@ -105,7 +109,7 @@
       <div class="container">
         <header class="section-header">
           <h2>Domaines d'expertise</h2>
-          <p class="section-intro">Quatre domaines au cœur de mon activité, avec une prise en charge personnalisée, de la première consultation au suivi après l'intervention.</p>
+          <p class="section-intro">Quatre domaines au cœur de son activité, avec une prise en charge personnalisée, de la première consultation au suivi après l'intervention.</p>
         </header>
 
         <article id="esthetique-du-regard" class="expertise">
@@ -140,7 +144,7 @@
           <figure class="photo"><div class="media"><img src="images/oculoplastique.jpg" alt="Le Dr Na’im Ben Miloud au bloc opératoire, avec un membre de l’équipe" width="800" height="896" style="object-position: 50% 30%" loading="lazy"></div></figure>
           <div class="expertise-text">
             <h3>Chirurgie oculoplastique</h3>
-            <p>Discipline dédiée aux pathologies des paupières, de l’orbite et des voies lacrymales : paupières tombantes, malpositions, lésions des paupières ou larmoiements persistants. Titulaire de la formation spécialisée en chirurgie orbito-palpébro-lacrymale, je propose une prise en charge personnalisée, alliant restauration de la fonction et respect de l’harmonie du regard.</p>
+            <p>Discipline dédiée aux pathologies des paupières, de l’orbite et des voies lacrymales : paupières tombantes, malpositions, lésions des paupières ou larmoiements persistants. Titulaire de la formation spécialisée en chirurgie orbito-palpébro-lacrymale, il propose une prise en charge personnalisée, alliant restauration de la fonction et respect de l’harmonie du regard.</p>
             <ul class="tags">
               <li><a href="expertises/ptosis.html">Ptosis (paupière tombante)</a></li>
               <li><a href="expertises/ectropion.html">Ectropion</a></li>
@@ -167,6 +171,36 @@
       </div>
     </section>
 
+    <section id="resultats" class="section section-dark results-teaser">
+      <div class="container teaser-grid">
+        <div class="teaser-text">
+          <h2>Résultats</h2>
+          <p class="lead">Des photos avant / après de patients pris en charge au cabinet, en esthétique du regard et en chirurgie oculoplastique, publiées avec leur accord écrit.</p>
+          <ul class="tags tags-light">
+            <li><a href="resultats.html#blepharoplastie">Blépharoplastie</a></li>
+            <li><a href="resultats.html#toxine-botulique">Toxine botulique</a></li>
+            <li><a href="resultats.html#ptosis">Ptosis</a></li>
+            <li><a href="resultats.html#ectropion">Ectropion</a></li>
+            <li><a href="resultats.html#entropion">Entropion</a></li>
+            <li><a href="resultats.html#tumeurs-paupieres">Tumeurs des paupières</a></li>
+            <li><a href="resultats.html#larmoiement">Voies lacrymales</a></li>
+          </ul>
+          <a class="button button-light" href="resultats.html">Voir tous les résultats</a>
+        </div>
+        <figure class="ba">
+          <div class="ba-frame">
+            <img src="images/resultats/photo-apres.svg" alt="Après : blépharoplastie supérieure" width="1200" height="800" loading="lazy">
+            <div class="ba-before"><img src="images/resultats/photo-avant.svg" alt="Avant : blépharoplastie supérieure" width="1200" height="800" loading="lazy"></div>
+            <span class="ba-tag ba-tag-before" aria-hidden="true">Avant</span>
+            <span class="ba-tag ba-tag-after" aria-hidden="true">Après</span>
+            <span class="ba-handle" aria-hidden="true"></span>
+            <input class="ba-range" type="range" min="0" max="100" value="50" aria-label="Comparer avant et après : blépharoplastie supérieure">
+          </div>
+          <figcaption>Blépharoplastie supérieure. Faites glisser le curseur pour comparer.</figcaption>
+        </figure>
+      </div>
+    </section>
+
     <section id="parcours" class="section section-tinted">
       <div class="container parcours-grid">
         <figure class="parcours-photo">
@@ -174,7 +208,7 @@
         </figure>
         <div>
           <h2>Parcours</h2>
-          <p class="lead">Interne puis chef de clinique au CHU de Rennes, j’y exerce aujourd’hui comme praticien hospitalier, en parallèle de mon cabinet à Dinard. Cette double activité me permet de rester au contact des techniques récentes et des cas complexes, tout en offrant à mes patients un suivi de proximité.</p>
+          <p class="lead">Interne puis chef de clinique au CHU de Rennes, le Dr Ben Miloud y exerce aujourd’hui comme praticien hospitalier, en parallèle de son activité en cabinet à Dinard. Cette double activité lui permet de rester au contact des techniques récentes et des cas complexes, tout en offrant à ses patients un suivi de proximité.</p>
 
           <h3 class="subsection-title">Formation et fonctions</h3>
           <ol class="timeline">
@@ -192,7 +226,11 @@
             </li>
             <li>
               <span class="timeline-date">2023</span>
-              <div><strong>DIU de chirurgie réfractive et de la cataracte</strong> (universités de Brest, Bordeaux, Paris et Toulouse) et <strong>diplôme européen d'ophtalmologie</strong> (European Board of Ophthalmology)</div>
+              <div><strong>DIU de chirurgie réfractive et de la cataracte</strong> (universités de Brest, Bordeaux, Paris et Toulouse)</div>
+            </li>
+            <li>
+              <span class="timeline-date">2023</span>
+              <div><strong>Diplôme européen d'ophtalmologie</strong> (European Board of Ophthalmology)</div>
             </li>
             <li>
               <span class="timeline-date">2022</span>
@@ -217,7 +255,7 @@
 
           <a class="highlight" href="https://www.youtube.com/@Dansloeildubloc" target="_blank" rel="noopener">
             <h3>Dans l'œil du bloc</h3>
-            <p>Un projet d'enseignement chirurgical que j'ai créé pour les internes et les chirurgiens ophtalmologues, sous forme de vidéos sur YouTube.</p>
+            <p>Un projet d'enseignement chirurgical qu'il a créé pour les internes et les chirurgiens ophtalmologues, sous forme de vidéos sur YouTube.</p>
             <span class="highlight-cta">Voir la chaîne<span class="visually-hidden"> (nouvel onglet)</span><svg class="icon-external" aria-hidden="true" viewBox="0 0 16 16" width="16" height="16"><path d="M6 3H3v10h10v-3M9 2h5v5M14 2 7 9" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
           </a>
         </div>
@@ -245,7 +283,7 @@
             </div>
           </li>
           <li>
-            <span class="publication-type">Chapitre</span>
+            <span class="publication-type">Article</span>
             <div>
               <p class="publication-title"><a href="https://www.em-consulte.com/article/1680941/orbitopathies-inflammatoires" target="_blank" rel="noopener">Orbitopathies inflammatoires<span class="visually-hidden"> (nouvel onglet)</span><svg class="icon-external" aria-hidden="true" viewBox="0 0 16 16" width="16" height="16"><path d="M6 3H3v10h10v-3M9 2h5v5M14 2 7 9" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></p>
               <p class="publication-source">EMC Ophtalmologie (Encyclopédie médico-chirurgicale), 2024</p>
@@ -306,12 +344,12 @@
           <div class="booking-options">
             <div class="booking-option">
               <h3>Consultation avec le Dr Ben Miloud</h3>
-              <p>Pour tout avis médical, chirurgical ou esthétique, contactez notre secrétariat afin de convenir d’un rendez-vous adapté à votre demande.</p>
+              <p>Pour tout avis médical, chirurgical ou esthétique, contactez le secrétariat afin de convenir d’un rendez-vous adapté à votre demande.</p>
               <a class="button button-light" href="tel:+33299163790">Appeler le secrétariat au 02 99 16 37 90</a>
             </div>
             <div class="booking-option">
               <h3>Bilan visuel</h3>
-              <p>Contrôle de la vision avec ma collaboratrice, Madame Lauranne GAUBERT, réservable en ligne.</p>
+              <p>Contrôle de la vision avec sa collaboratrice, Madame Lauranne Gaubert, réservable en ligne.</p>
               <!-- Lien Doctolib à remplacer par l'URL de la fiche de la collaboratrice -->
               <a class="button button-outline-light" href="https://www.doctolib.fr/" target="_blank" rel="noopener">Réserver sur Doctolib<span class="visually-hidden"> (nouvel onglet)</span><svg class="icon-external" aria-hidden="true" viewBox="0 0 16 16" width="16" height="16"><path d="M6 3H3v10h10v-3M9 2h5v5M14 2 7 9" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
             </div>
@@ -368,12 +406,12 @@
       <div class="booking-options">
         <div class="booking-option">
           <h3>Consultation avec le Dr Ben Miloud</h3>
-          <p>Pour tout avis médical, chirurgical ou esthétique, contactez notre secrétariat afin de convenir d’un rendez-vous adapté à votre demande.</p>
+          <p>Pour tout avis médical, chirurgical ou esthétique, contactez le secrétariat afin de convenir d’un rendez-vous adapté à votre demande.</p>
           <a class="button" href="tel:+33299163790">Appeler le secrétariat au 02 99 16 37 90</a>
         </div>
         <div class="booking-option">
           <h3>Bilan visuel</h3>
-          <p>Contrôle de la vision avec ma collaboratrice, Madame Lauranne GAUBERT, réservable en ligne.</p>
+          <p>Contrôle de la vision avec sa collaboratrice, Madame Lauranne Gaubert, réservable en ligne.</p>
           <a class="button button-secondary" href="https://www.doctolib.fr/" target="_blank" rel="noopener">Réserver sur Doctolib<span class="visually-hidden"> (nouvel onglet)</span><svg class="icon-external" aria-hidden="true" viewBox="0 0 16 16" width="16" height="16"><path d="M6 3H3v10h10v-3M9 2h5v5M14 2 7 9" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
         </div>
       </div>
@@ -420,6 +458,6 @@
       <p>Ce site contient des liens vers des sites tiers (Doctolib, YouTube, éditeurs scientifiques). Le cabinet n'est pas responsable de leur contenu ni de leurs pratiques en matière de données personnelles.</p>
     </div>
   </dialog>
-  <script src="js/main.js?v=4" defer></script>
+  <script src="js/main.js?v=6" defer></script>
 </body>
 </html>

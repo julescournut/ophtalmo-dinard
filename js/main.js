@@ -62,3 +62,52 @@ document.querySelectorAll('.dialog').forEach((dialog) => {
     }
   });
 });
+
+document.querySelectorAll('.ba-range').forEach((range) => {
+  const frame = range.closest('.ba-frame');
+  const update = () => frame.style.setProperty('--pos', `${range.value}%`);
+  range.addEventListener('input', update);
+  update();
+});
+
+const filters = document.querySelector('.filters');
+if (filters) {
+  const buttons = [...filters.querySelectorAll('.filter')];
+  const results = [...document.querySelectorAll('.result')];
+  const empty = document.querySelector('.results-empty');
+  const apply = (value) => {
+    const known = buttons.some((button) => button.dataset.filter === value);
+    const current = known ? value : 'tous';
+    buttons.forEach((button) => button.setAttribute('aria-pressed', String(button.dataset.filter === current)));
+    let visible = 0;
+    results.forEach((result) => {
+      const show = current === 'tous' || result.dataset.intervention === current;
+      result.hidden = !show;
+      visible += show ? 1 : 0;
+    });
+    empty.hidden = visible > 0;
+  };
+  buttons.forEach((button) => button.addEventListener('click', () => {
+    apply(button.dataset.filter);
+    history.replaceState(null, '', button.dataset.filter === 'tous' ? window.location.pathname : `#${button.dataset.filter}`);
+  }));
+  filters.hidden = false;
+  apply(window.location.hash.slice(1));
+}
+
+const menuToggle = document.querySelector('.menu-toggle');
+if (menuToggle) {
+  const setMenu = (open) => {
+    header.classList.toggle('menu-open', open);
+    menuToggle.setAttribute('aria-expanded', String(open));
+    menuToggle.setAttribute('aria-label', open ? 'Fermer le menu' : 'Ouvrir le menu');
+  };
+  menuToggle.addEventListener('click', () => setMenu(!header.classList.contains('menu-open')));
+  header.querySelectorAll('.nav-links a').forEach((link) => link.addEventListener('click', () => setMenu(false)));
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && header.classList.contains('menu-open')) {
+      setMenu(false);
+      menuToggle.focus();
+    }
+  });
+}

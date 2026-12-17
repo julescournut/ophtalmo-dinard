@@ -1,0 +1,13 @@
+# Version de démonstration : le site ne doit être ni exploré ni référencé.
+# La protection principale reste la balise <meta name="robots" content="noindex, nofollow"> de chaque page.
+User-agent: *
+Disallow: /
+
+# À la mise en ligne définitive, sur le domaine du cabinet :
+# 1. remplacer les deux lignes ci-dessus par celles-ci (sans le #) ;
+# 2. retirer la balise noindex de chaque page ;
+# 3. mettre le domaine définitif dans sitemap.xml.
+#
+# User-agent: *
+# Allow: /
+# Sitemap: https://www.exemple.fr/sitemap.xml

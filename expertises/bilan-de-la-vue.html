@@ -7,12 +7,12 @@
   <meta name="description" content="Le bilan de la vue contrôle votre acuité, adapte vos lunettes et dépiste les maladies de l'œil. Réalisé au cabinet de Dinard, réservable en ligne sur Doctolib.">
   <!-- Version de démonstration : retirer cette ligne à la mise en ligne définitive -->
   <meta name="robots" content="noindex, nofollow">
-  <link rel="icon" href="../favicon.ico" sizes="32x32">
-  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="icon" href="../favicon.ico?v=2" sizes="32x32">
+  <link rel="icon" href="../favicon.svg?v=2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2">
   <link rel="preload" href="../fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../css/style.css?v=18">
+  <link rel="stylesheet" href="../css/style.css?v=28">
 </head>
 <body>
   <a class="skip-link" href="#contenu">Aller au contenu</a>
@@ -20,20 +20,23 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="../index.html">
-        <img class="brand-logo" src="../favicon.svg" alt="" width="44" height="44">
         <span class="brand-text">
           <span class="brand-name">Dr BEN MILOUD</span>
         </span>
       </a>
-      <nav aria-label="Navigation principale">
-        <ul class="nav-links">
-          <li><a href="../index.html#expertises">Expertises</a></li>
-          <li><a href="../index.html#parcours">Parcours</a></li>
-          <li><a href="../index.html#cabinet">Le cabinet</a></li>
-          <li><a href="../index.html#contact">Contact</a></li>
-        </ul>
-      </nav>
-      <a class="button header-button" href="../index.html#contact" data-open-dialog="rendez-vous"><span class="button-long">Prendre rendez-vous</span><span class="button-short">Rendez-vous</span></a>
+      <div class="header-actions">
+        <nav id="menu-principal" aria-label="Navigation principale">
+          <ul class="nav-links">
+            <li><a href="../index.html#expertises">Expertises</a></li>
+            <li><a href="../resultats.html">Résultats</a></li>
+            <li><a href="../index.html#parcours">Parcours</a></li>
+            <li><a href="../index.html#cabinet">Le cabinet</a></li>
+            <li><a href="../index.html#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <a class="button header-button" href="../index.html#contact" data-open-dialog="rendez-vous"><svg class="icon-calendar" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="1" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3.5 10h17M8 3v4M16 3v4" stroke="currentColor" stroke-width="1.6"/></svg><span>Rendez-vous</span></a>
+        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu-principal" aria-label="Ouvrir le menu"><svg class="icon-menu" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><svg class="icon-close" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+      </div>
     </div>
   </header>
 
@@ -44,7 +47,7 @@
         <a class="back-link" href="../index.html#ophtalmologie-generale"><svg aria-hidden="true" viewBox="0 0 16 16" width="16" height="16"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>Retour</a>
         <p class="page-domain">Ophtalmologie générale et cataracte</p>
         <h1>Bilan de la vue</h1>
-        <p class="lead">Le bilan de la vue permet de contrôler votre vision, d'adapter votre correction et de dépister les maladies de l'œil. Il est réalisé au cabinet avec ma collaboratrice.</p>
+        <p class="lead">Le bilan de la vue permet de contrôler votre vision, d'adapter votre correction et de dépister les maladies de l'œil. Il est réalisé au cabinet avec sa collaboratrice.</p>
       </div>
     </div>
 
@@ -52,7 +55,7 @@
       <div class="container page-grid">
         <div class="page-content">
           <h2>De quoi s'agit-il ?</h2>
-          <p>Le bilan de la vue est un contrôle régulier de l'ensemble de l'œil. Il mesure la qualité de votre vision et détecte, parfois avant tout symptôme, des maladies comme le <a href="glaucome.html">glaucome</a>, la <a href="dmla.html">DMLA</a> ou la <a href="cataracte.html">cataracte</a>. Il est réalisé au cabinet avec ma collaboratrice, et peut se réserver en ligne sur Doctolib.</p>
+          <p>Le bilan de la vue est un contrôle régulier de l'ensemble de l'œil. Il mesure la qualité de votre vision et détecte, parfois avant tout symptôme, des maladies comme le <a href="glaucome.html">glaucome</a>, la <a href="dmla.html">DMLA</a> ou la <a href="cataracte.html">cataracte</a>. Il est réalisé au cabinet avec sa collaboratrice, et peut se réserver en ligne sur Doctolib.</p>
 
           <h2>Pour qui ?</h2>
           <ul>
@@ -72,7 +75,7 @@
           </ul>
 
           <h2>Le suivi</h2>
-          <p>À l'issue de l'examen, je vous explique les résultats. Une ordonnance de lunettes peut être remise si besoin. Si un examen complémentaire ou un traitement est nécessaire, il vous est proposé, avec une orientation vers un autre spécialiste quand c'est utile. Le rythme des contrôles dépend de votre âge et de votre situation.</p>
+          <p>À l'issue de l'examen, le Dr Ben Miloud vous explique les résultats. Une ordonnance de lunettes peut être remise si besoin. Si un examen complémentaire ou un traitement est nécessaire, il vous est proposé, avec une orientation vers un autre spécialiste quand c'est utile. Le rythme des contrôles dépend de votre âge et de votre situation.</p>
           <p>Une baisse brutale de la vision, des éclairs lumineux, de nombreuses mouches volantes d'apparition récente, un œil rouge et douloureux ne relèvent pas d'un bilan de routine : ils nécessitent une consultation rapide.</p>
 
           <h2>Précautions</h2>
@@ -99,7 +102,7 @@
       <div class="container page-cta-inner">
         <div>
           <h2>Prendre rendez-vous au cabinet</h2>
-          <p>Le bilan de la vue est réalisé au cabinet avec ma collaboratrice et se réserve en ligne. Pour un avis spécialisé ou un projet de chirurgie, le secrétariat organise un rendez-vous avec moi.</p>
+          <p>Le bilan de la vue est réalisé au cabinet avec sa collaboratrice et se réserve en ligne. Pour un avis spécialisé ou un projet de chirurgie, le secrétariat organise un rendez-vous avec le Dr Ben Miloud.</p>
         </div>
         <a class="button button-light" href="../index.html#contact" data-open-dialog="rendez-vous">Prendre rendez-vous</a>
       </div>
@@ -124,18 +127,18 @@
       <div class="booking-options">
         <div class="booking-option">
           <h3>Consultation avec le Dr Ben Miloud</h3>
-          <p>Pour tout avis médical, chirurgical ou esthétique, contactez notre secrétariat afin de convenir d’un rendez-vous adapté à votre demande.</p>
+          <p>Pour tout avis médical, chirurgical ou esthétique, contactez le secrétariat afin de convenir d’un rendez-vous adapté à votre demande.</p>
           <a class="button" href="tel:+33299163790">Appeler le secrétariat au 02 99 16 37 90</a>
         </div>
         <div class="booking-option">
           <h3>Bilan visuel</h3>
-          <p>Contrôle de la vision avec ma collaboratrice, Madame Lauranne GAUBERT, réservable en ligne.</p>
+          <p>Contrôle de la vision avec sa collaboratrice, Madame Lauranne Gaubert, réservable en ligne.</p>
           <a class="button button-secondary" href="https://www.doctolib.fr/" target="_blank" rel="noopener">Réserver sur Doctolib<span class="visually-hidden"> (nouvel onglet)</span><svg class="icon-external" aria-hidden="true" viewBox="0 0 16 16" width="16" height="16"><path d="M6 3H3v10h10v-3M9 2h5v5M14 2 7 9" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
         </div>
       </div>
       <p class="booking-more"><a href="../index.html#contact">Adresse, horaires et informations pratiques</a></p>
     </div>
   </dialog>
-  <script src="../js/main.js?v=4" defer></script>
+  <script src="../js/main.js?v=6" defer></script>
 </body>
 </html>
